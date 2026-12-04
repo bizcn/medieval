@@ -9,7 +9,7 @@
   "node": "v22.23.2",
   "pnpm": "pnpm/10.18.3 npm/? node/v22.23.2 win32 x64",
   "lockfileSha256": "8143ab9e25b0be608a302174d6a0f18616a661f2ff39c84309b65fa4041344df",
-  "generatedAt": "2026-12-04T03:58:46.625Z",
+  "generatedAt": "2026-12-04T04:50:23.823Z",
   "pages": 766,
   "indexablePages": 766,
   "searchDocuments": 682,
@@ -3717,8 +3717,8 @@
     },
     {
       "path": "en/stories/indian-ocean-monsoon-en/index.html",
-      "bytes": 56173,
-      "sha256": "73dabc5223e6fdd03398ffbf48e21a17b53d70865ec738fba8e88535821e71c5"
+      "bytes": 56181,
+      "sha256": "57ddee21e119a0c7006016f15b035736acacd0d5c682e928f948ac5192170810"
     },
     {
       "path": "en/stories/islamic-commercial-credit-en/index.html",
@@ -3837,8 +3837,8 @@
     },
     {
       "path": "en/stories/silk-road-network-en/index.html",
-      "bytes": 55235,
-      "sha256": "2bf8de95ea25fd0d254068b30579d4c2de77fc3f3264c761d7f5e49fd215596b"
+      "bytes": 55243,
+      "sha256": "97f4b63299e5a038117649f8bc545d9024ebf34ba9d95f385fd1619a7e2dfaa5"
     },
     {
       "path": "en/stories/swahili-coast-city-states-en/index.html",
@@ -5422,8 +5422,8 @@
     },
     {
       "path": "stories/indian-ocean-monsoon-zh/index.html",
-      "bytes": 54686,
-      "sha256": "62741790c26f8a0315605843e0257c99c7325f12052aa792083a30790a2dcc8e"
+      "bytes": 54691,
+      "sha256": "0ce7ca53e5af35c02d50f210c71b6f49265a900478313510fc52d1fc86f00906"
     },
     {
       "path": "stories/islamic-commercial-credit-zh/index.html",
@@ -5542,8 +5542,8 @@
     },
     {
       "path": "stories/silk-road-network-zh/index.html",
-      "bytes": 53749,
-      "sha256": "95d4308d0dd690c68742b7ea5f76f39b0ed5e0a81d66f9cee055596661546cba"
+      "bytes": 53754,
+      "sha256": "2832bae915b982eae14ffaed08a6a3409d9a0d0a8196ad2cff6f39ede5d8dd0f"
     },
     {
       "path": "stories/swahili-coast-city-states-zh/index.html",
@@ -5583,7 +5583,7 @@
     {
       "path": "sw.js",
       "bytes": 2750,
-      "sha256": "32c38d89cc8a68c72ccec2cf9e4159ad8db4876ac9e4ce47fcde500a2d6d0fbc"
+      "sha256": "5564a7b0715100f92bfe0ce32ed44a0796f4384aa108d544ae0aa949494470b0"
     },
     {
       "path": "world/index.html",

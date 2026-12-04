@@ -1,4 +1,4 @@
-const VERSION = 'd569cb4851cd';
+const VERSION = '6d511681b38a';
 const BASE = new URL(self.registration.scope).pathname;
 const SHELL = BASE;
 const ENGLISH_HOME = `${BASE}en/`;
